@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Kopi Lelet WEKA | Asli Rembang</title>
+    <meta name="description" content="Katalog resmi Kopi Lelet WEKA khas Rembang. Nikmati kopi hitam pekat dengan ampas halus yang cocok untuk tradisi nglelet. Tersedia dalam kemasan 100g, 250g, 500g, dan 1Kg.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Promo Banner -->
+    <div class="promo-banner" id="promoBanner">
+        <p>🎉 Gratis Ongkir untuk pemesanan di atas <strong>Rp 100.000</strong> &nbsp;|&nbsp; 📦 Pengiriman ke seluruh Indonesia</p>
+        <button class="promo-close" onclick="document.getElementById('promoBanner').style.display='none'">✕</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#beranda" class="logo">
+                <img src="assets/logo.png" alt="WEKA Logo" id="nav-logo">
+                <span>KOPI WEKA</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#beranda" class="nav-link">Beranda</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#kenapa" class="nav-link">Keunggulan</a></li>
+                <li><a href="#katalog" class="nav-link">Katalog</a></li>
+                <li><a href="#testimoni" class="nav-link">Testimoni</a></li>
+                <li><a href="#pesan" class="btn-nav nav-link">Pesan Sekarang</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="beranda" class="hero" style="background-image: linear-gradient(rgba(18, 14, 10, 0.75), rgba(18, 14, 10, 0.8)), url('assets/hero.png');">
+        <div class="hero-content">
+            <div class="hero-badge reveal">✦ Asli Khas Rembang, Jawa Tengah</div>
+            <h1 class="reveal">Kopi Lelet<br><span class="highlight">WEKA</span></h1>
+            <p class="reveal">Nikmati pekatnya kopi Robusta pilihan dengan ampas super halus yang sempurna untuk tradisi nglelet. Citarasa autentik yang tak lekang oleh waktu.</p>
+            <div class="hero-btns reveal">
+                <a href="#katalog" class="btn-primary">Lihat Katalog</a>
+                <a href="#tentang" class="btn-outline">Pelajari Lebih</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- Stats Counter Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                <p>Pelanggan Puas</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="5">0</span><span class="stat-suffix"> Thn</span>
+                <p>Pengalaman</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                <p>Robusta Pilihan</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="4">0</span><span class="stat-suffix"> Varian</span>
+                <p>Ukuran Tersedia</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="about">
+        <div class="about-container">
+            <div class="about-text reveal">
+                <div class="section-label">Tentang Kami</div>
+                <h2>Lebih Dari Sekadar Kopi</h2>
+                <p>Kopi Lelet adalah tradisi unik dari pesisir Rembang, Jawa Tengah. Yang membedakan Kopi Lelet WEKA adalah proses penggilingan biji kopi Robusta pilihan hingga menjadi bubuk yang <strong>sangat halus</strong>.</p>
+                <p>Ampas kopi WEKA dirancang khusus agar mudah menempel, sehingga sangat cocok digunakan untuk tradisi "nglelet" atau membatik batang rokok dengan ampas kopi.</p>
+                <ul class="features">
+                    <li class="reveal"><span class="icon">✓</span> 100% Robusta Pilihan Rembang</li>
+                    <li class="reveal"><span class="icon">✓</span> Ampas Super Halus untuk Nglelet</li>
+                    <li class="reveal"><span class="icon">✓</span> Aroma Kuat, Pekat, dan Autentik</li>
+                    <li class="reveal"><span class="icon">✓</span> Tanpa Campuran, Tanpa Pengawet</li>
+                </ul>
+            </div>
+            <div class="about-image reveal">
+                <img src="assets/product.png" alt="Produk Kopi Weka">
+                <div class="glass-card">Premium Quality</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kenapa WEKA Section -->
+    <section id="kenapa" class="kenapa">
+        <div class="section-title reveal">
+            <div class="section-label">Keunggulan</div>
+            <h2>Kenapa Pilih WEKA?</h2>
+            <p>Kami bukan sekadar kopi, kami adalah warisan budaya Rembang.</p>
+        </div>
+        <div class="kenapa-grid">
+            <div class="kenapa-card reveal">
+                <div class="kenapa-icon">☕</div>
+                <h3>Ampas Super Halus</h3>
+                <p>Digiling sangat halus, sempurna untuk tradisi nglelet yang membutuhkan konsistensi ampas.</p>
+            </div>
+            <div class="kenapa-card reveal">
+                <div class="kenapa-icon">🌿</div>
+                <h3>100% Alami</h3>
+                <p>Tidak menggunakan bahan pengawet, pewarna, atau campuran apapun. Murni biji kopi Robusta.</p>
+            </div>
+            <div class="kenapa-card reveal">
+                <div class="kenapa-icon">📦</div>
+                <h3>Kemasan Variatif</h3>
+                <p>Tersedia dari 100g hingga 1Kg, sesuai kebutuhan ngopi harian atau stok warung Anda.</p>
+            </div>
+            <div class="kenapa-card reveal">
+                <div class="kenapa-icon">🚀</div>
+                <h3>Pengiriman Cepat</h3>
+                <p>Pesanan langsung kami proses dan kirim ke seluruh penjuru Indonesia.</p>
+            </div>
+            <div class="kenapa-card reveal">
+                <div class="kenapa-icon">💬</div>
+                <h3>Pesan via WhatsApp</h3>
+                <p>Pemesanan mudah, cukup chat WhatsApp admin kami. Cepat, responsif, dan terpercaya.</p>
+            </div>
+            <div class="kenapa-card reveal">
+                <div class="kenapa-icon">🏆</div>
+                <h3>Terpercaya Sejak Lama</h3>
+                <p>Dipercaya ratusan pelanggan setia dari Rembang dan berbagai kota di Indonesia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="katalog" class="catalog">
+        <div class="section-title reveal">
+            <div class="section-label">Produk Kami</div>
+            <h2>Katalog Produk WEKA</h2>
+            <p>Pilih ukuran yang pas untuk kebutuhan ngopi Anda.</p>
+        </div>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card reveal">
+                <div class="product-img">
+                    <img src="assets/product.png" alt="Kopi WEKA 100g">
+                </div>
+                <div class="product-info">
+                    <h3>Kopi WEKA 100 Gram</h3>
+                    <p class="desc">Kemasan praktis, cocok untuk pertama kali mencoba atau dibawa bepergian.</p>
+                    <p class="price">Rp 15.000</p>
+                    <button class="btn-order" id="btn-100g" onclick="pesanWhatsApp('Kopi WEKA 100 Gram', '15.000')">🛒 Pesan via WA</button>
+                </div>
+            </div>
+
+            <!-- Product 2 - Best Seller -->
+            <div class="product-card best-seller reveal">
+                <div class="badge">⭐ Best Seller</div>
+                <div class="product-img">
+                    <img src="assets/product.png" alt="Kopi WEKA 250g">
+                </div>
+                <div class="product-info">
+                    <h3>Kopi WEKA 250 Gram</h3>
+                    <p class="desc">Ukuran paling populer! Stok ngopi santai di rumah untuk seminggu penuh.</p>
+                    <p class="price">Rp 35.000</p>
+                    <button class="btn-order" id="btn-250g" onclick="pesanWhatsApp('Kopi WEKA 250 Gram', '35.000')">🛒 Pesan via WA</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card reveal">
+                <div class="product-img">
+                    <img src="assets/product.png" alt="Kopi WEKA 500g">
+                </div>
+                <div class="product-info">
+                    <h3>Kopi WEKA 500 Gram</h3>
+                    <p class="desc">Kemasan hemat untuk pecinta kopi sejati. Nikmati bersama teman dan keluarga.</p>
+                    <p class="price">Rp 65.000</p>
+                    <button class="btn-order" id="btn-500g" onclick="pesanWhatsApp('Kopi WEKA 500 Gram', '65.000')">🛒 Pesan via WA</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card reveal">
+                <div class="badge badge-hemat">💰 Paling Hemat</div>
+                <div class="product-img">
+                    <img src="assets/product.png" alt="Kopi WEKA 1kg">
+                </div>
+                <div class="product-info">
+                    <h3>Kopi WEKA 1 Kg</h3>
+                    <p class="desc">Ukuran keluarga atau untuk kebutuhan warkop. Stok aman, harga lebih ekonomis.</p>
+                    <p class="price">Rp 120.000</p>
+                    <button class="btn-order" id="btn-1kg" onclick="pesanWhatsApp('Kopi WEKA 1 Kg', '120.000')">🛒 Pesan via WA</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Section -->
+    <section id="testimoni" class="testimoni">
+        <div class="section-title reveal">
+            <div class="section-label">Ulasan Pelanggan</div>
+            <h2>Kata Mereka Tentang WEKA</h2>
+            <p>Sudah dipercaya ratusan pelanggan dari berbagai penjuru Jawa dan Indonesia.</p>
+        </div>
+        <div class="testimoni-grid">
+            <div class="testimoni-card reveal">
+                <div class="stars">★★★★★</div>
+                <p>"Kopi WEKA ini enak banget, ampasnya halus banget pas buat nglelet. Beda banget sama kopi biasa. Cocok buat yang suka kopi pekat!"</p>
+                <div class="reviewer">
+                    <div class="avatar">RH</div>
+                    <div>
+                        <strong>Rudi H.</strong>
+                        <span>Rembang, Jawa Tengah</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimoni-card reveal">
+                <div class="stars">★★★★★</div>
+                <p>"Sudah langganan WEKA bertahun-tahun. Aromanya khas, nempel di mulut. Setiap pagi pasti nyeduh WEKA, ga bisa beralih ke kopi lain!"</p>
+                <div class="reviewer">
+                    <div class="avatar">SW</div>
+                    <div>
+                        <strong>Slamet W.</strong>
+                        <span>Blora, Jawa Tengah</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimoni-card reveal">
+                <div class="stars">★★★★☆</div>
+                <p>"Pesennya gampang banget lewat WhatsApp, langsung dibalas dan cepet dikirimnya. Kualitas kopi mantep, recommended buat yang belum coba!"</p>
+                <div class="reviewer">
+                    <div class="avatar">AM</div>
+                    <div>
+                        <strong>Agus M.</strong>
+                        <span>Semarang, Jawa Tengah</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="pesan" class="cta">
+        <div class="cta-content reveal">
+            <div class="section-label light">Mau Pesan?</div>
+            <h2>Ingin Memesan atau Ada Pertanyaan?</h2>
+            <p>Kami juga melayani pesanan grosir untuk warkop atau hajatan dengan harga spesial. Chat admin kami sekarang!</p>
+            <div class="cta-btns">
+                <button class="btn-whatsapp" id="btn-grosir" onclick="pesanKustom()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Chat Admin WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand reveal">
+                <img src="assets/logo.png" alt="Logo WEKA" class="footer-logo">
+                <h3>KOPI WEKA</h3>
+                <p>Kopi Lelet Asli Rembang. Menjaga tradisi nglelet dalam setiap seduhan yang penuh makna.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn" title="Instagram">📸 Instagram</a>
+                    <a href="#" class="social-btn" title="TikTok">🎵 TikTok</a>
+                </div>
+            </div>
+            <div class="footer-links reveal">
+                <h4>Navigasi</h4>
+                <a href="#beranda">Beranda</a>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#kenapa">Keunggulan</a>
+                <a href="#katalog">Katalog Produk</a>
+                <a href="#testimoni">Testimoni</a>
+            </div>
+            <div class="footer-contact reveal">
+                <h4>Kontak</h4>
+                <p>📍 Rembang, Jawa Tengah, Indonesia</p>
+                <p>📱 +62 857-2879-5214</p>
+                <p>⏰ Senin – Sabtu: 08.00 – 21.00 WIB</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kopi Lelet WEKA. All rights reserved. Made with ❤️ from Rembang.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="floating-wa" id="floatingWA" onclick="pesanKustom(); return false;" title="Chat WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="floating-wa-tooltip">Pesan Sekarang!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
